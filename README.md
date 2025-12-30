@@ -1,0 +1,2 @@
+A calm and minimal meditation app concept focused on mindfulness, mood tracking, and guided sessions. Designed with a mobile-first approach to promote clarity, emotional comfort, and ease of use.
+A food ordering app UI concept created as part of an internship task, inspired by real-world platforms like Swiggy and Zomato. Includes menu browsing, cart, checkout, and order tracking with a user-friendly flow.
